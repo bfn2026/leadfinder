@@ -1,0 +1,14 @@
+# Supabase CLI config for LeadFinder. project_id is set by `supabase link`.
+project_id = "leadfinder"
+
+[functions.leadfinder-search]
+verify_jwt = true
+[functions.leadfinder-score]
+verify_jwt = true
+[functions.leadfinder-outreach]
+verify_jwt = true
+[functions.leadfinder-team]
+verify_jwt = true
+# Public: email unsubscribe links and the Twilio STOP webhook must work without a login.
+[functions.leadfinder-unsubscribe]
+verify_jwt = false
