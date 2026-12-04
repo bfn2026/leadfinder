@@ -23,7 +23,7 @@ Deno.serve(handle(async (req) => {
 
   if (b.action === "invite") {
     const email = b.email.toLowerCase();
-    const redirectTo = Deno.env.get("LEADFINDER_APP_URL") ? `${Deno.env.get("LEADFINDER_APP_URL")}/login` : undefined;
+    const redirectTo = Deno.env.get("LEADFINDER_APP_URL") ? `${Deno.env.get("LEADFINDER_APP_URL")}/reset-password` : undefined;
     let invitedId: string | null = null;
     const { data, error } = await db.auth.admin.inviteUserByEmail(email, { redirectTo });
     if (error) {
